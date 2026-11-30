@@ -2,8 +2,8 @@
 
 A full-stack web application where campus users report lost or found items, search listings, submit claims and track recovery requests. Built for the Web Technology and Internet Programming individual project (Sai University, 2026–27).
 
-**Live app:** _paste your deployed URL here_
-**GitHub:** _paste your repository URL here_
+**Live app:** https://campus-lost-found-g3m6.onrender.com/
+**GitHub:** https://github.com/saijaynims/Campus-lost-found
 
 ## Tech stack
 - Frontend: HTML5, CSS3, JavaScript ES6+ (ES modules, Fetch API, async/await)
