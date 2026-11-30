@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Report Item | Campus Lost and Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site"><div class="bar"><a class="brand" href="/">Campus Lost &amp; Found</a><nav id="nav"></nav></div></header>
+  <main>
+    <h1>Report an item</h1>
+    <p class="sub">Tell us what you lost or found. Fields marked * are required.</p>
+    <form id="form" class="form wide card" novalidate>
+      <div><label for="type">Listing type *</label>
+        <select id="type" required><option value="lost">I lost something</option><option value="found">I found something</option></select></div>
+      <div><label for="name">Item name *</label><input id="name" required maxlength="100" placeholder="e.g. Black laptop bag"></div>
+      <div><label for="category">Category *</label><select id="category" required></select></div>
+      <div><label for="description">Description *</label><textarea id="description" rows="4" required maxlength="1000" placeholder="Colour, brand, distinguishing marks…"></textarea></div>
+      <div><label for="location">Location *</label><input id="location" required placeholder="e.g. Library, Block A"></div>
+      <div><label for="date">Date *</label><input id="date" type="date" required></div>
+      <div><label for="image">Image (optional, max 2 MB)</label><input id="image" type="file" accept="image/jpeg,image/png,image/gif,image/webp"></div>
+
+      <div id="dupes" class="alert" hidden></div>
+      <div id="error" class="error" role="alert"></div>
+      <div class="row-actions"><button class="btn" type="submit">Submit report</button><a class="btn secondary" href="/">Cancel</a></div>
+    </form>
+  </main>
+  <script type="module" src="/js/report.js"></script>
+</body>
+</html>

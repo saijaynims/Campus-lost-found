@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Dashboard | Campus Lost and Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site"><div class="bar"><a class="brand" href="/">Campus Lost &amp; Found</a><nav id="nav"></nav></div></header>
+  <main>
+    <h1>My dashboard</h1>
+    <p class="sub">Manage your listings and track claims.</p>
+
+    <h2>My listings</h2>
+    <div class="table-wrap"><table><thead><tr><th>Item</th><th>Type</th><th>Status</th><th>Date</th><th>Actions</th></tr></thead><tbody id="myItems"></tbody></table></div>
+
+    <h2>Claims on my items</h2>
+    <div class="table-wrap"><table><thead><tr><th>Item</th><th>Claimant</th><th>Message</th><th>Status</th><th>Actions</th></tr></thead><tbody id="received"></tbody></table></div>
+
+    <h2>Claims I submitted</h2>
+    <div class="table-wrap"><table><thead><tr><th>Item</th><th>My message</th><th>Status</th></tr></thead><tbody id="myClaims"></tbody></table></div>
+  </main>
+  <script type="module" src="/js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register | Campus Lost and Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site"><div class="bar"><a class="brand" href="/">Campus Lost &amp; Found</a><nav id="nav"></nav></div></header>
+  <main>
+    <h1>Create account</h1>
+    <p class="sub">Already registered? <a href="/login.html">Login</a>.</p>
+    <form id="form" class="form card" novalidate>
+      <div><label for="name">Full name</label><input id="name" required minlength="2" autocomplete="name"></div>
+      <div><label for="email">Email</label><input id="email" type="email" required autocomplete="username"></div>
+      <div><label for="password">Password (min 6 characters)</label><input id="password" type="password" required minlength="6" autocomplete="new-password"></div>
+      <div id="error" class="error" role="alert"></div>
+      <button class="btn" type="submit">Register</button>
+    </form>
+  </main>
+  <script type="module" src="/js/register.js"></script>
+</body>
+</html>

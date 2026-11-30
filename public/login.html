@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Campus Lost and Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site"><div class="bar"><a class="brand" href="/">Campus Lost &amp; Found</a><nav id="nav"></nav></div></header>
+  <main>
+    <h1>Login</h1>
+    <p class="sub">New here? <a href="/register.html">Create an account</a>.</p>
+    <form id="form" class="form card" novalidate>
+      <div><label for="email">Email</label><input id="email" type="email" required autocomplete="username"></div>
+      <div><label for="password">Password</label><input id="password" type="password" required autocomplete="current-password"></div>
+      <div id="error" class="error" role="alert"></div>
+      <button class="btn" type="submit">Login</button>
+    </form>
+  </main>
+  <script type="module" src="/js/login.js"></script>
+</body>
+</html>

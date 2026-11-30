@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin | Campus Lost and Found</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site"><div class="bar"><a class="brand" href="/">Campus Lost &amp; Found</a><nav id="nav"></nav></div></header>
+  <main>
+    <h1>Admin dashboard</h1>
+    <div id="denied" class="error"></div>
+    <div id="content" hidden>
+      <div id="stats" class="stats"></div>
+      <div class="card" style="margin-bottom:20px"><strong>Listings by type</strong><div id="bars" class="bars" style="margin-top:10px"></div></div>
+
+      <h2>All listings</h2>
+      <div class="table-wrap"><table><thead><tr><th>Item</th><th>Type</th><th>Posted by</th><th>Status</th><th>Actions</th></tr></thead><tbody id="items"></tbody></table></div>
+
+      <h2>All claims</h2>
+      <div class="table-wrap"><table><thead><tr><th>Item</th><th>Claimant</th><th>Message</th><th>Status</th><th>Actions</th></tr></thead><tbody id="claims"></tbody></table></div>
+    </div>
+  </main>
+  <script type="module" src="/js/admin.js"></script>
+</body>
+</html>
